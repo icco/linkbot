@@ -1,6 +1,6 @@
 module go.icco.me/linkbot
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/bwmarrin/discordgo v0.29.0
